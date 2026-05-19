@@ -1,0 +1,1 @@
+let newHighscore = 0;
